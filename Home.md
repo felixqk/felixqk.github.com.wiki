@@ -4,6 +4,8 @@ Welcome to the felixqk.github.com wiki!
 `Todo:`
 - [ ] Getup at 7:00
 - [ ] run for 1 hour
+- [ ] play piano for 0.5 hour
+- [ ] Sleep at 11:30
 
 ---
 ##### `Jun 23, 2015`
