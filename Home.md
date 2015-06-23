@@ -7,9 +7,13 @@ Welcome to the felixqk.github.com wiki!
 - [ ] play piano for 0.5 hour
 - [ ] Sleep at 11:30
 
+`Problems & Opportunities:`
+
 ---
 ##### `Jun 23, 2015`
 `Todo:`
 - [ ] Update homepage for 1 hour, reflect and repositioning
 - [ ] Sleep at 11:30
+
+`Problems & Opportunities:`
 
