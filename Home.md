@@ -16,7 +16,8 @@ Welcome to the felixqk.github.com wiki!
 - [ ] Sleep at 11:30
 
 `Problems & Opportunities:`
-- Sleep late, mean to fail task 1&2, let's try again tmr
+* Sleep late, mean to fail task 1&2, let's try again tmr
+
 ---
 ##### `Jun 24, 2015`
 `Todo:`
